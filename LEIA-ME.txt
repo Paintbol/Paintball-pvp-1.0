@@ -1,12 +1,15 @@
 PAINTBALL PVP
 
-Conteúdo:
-- index.html: jogo Paintball PVP.
+Para testar no Android:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta Paintball_PVP_pagina.
+3. Abra o arquivo index.html com Chrome ou outro navegador.
 
-Como testar:
-1. Extraia esta pasta.
-2. Abra index.html em um navegador moderno, de preferência no celular em modo paisagem.
+Para publicar no GitHub Pages:
+1. Abra seu repositório.
+2. Envie index.html para a raiz do repositório (não dentro de outra pasta).
+3. Confirme em Commit changes.
+4. Em Settings > Pages, selecione a branch principal e a pasta /(root).
+5. Aguarde a publicação e abra o endereço do site.
 
-Para gerar um APK:
-Use esta pasta como conteúdo web de um projeto Android com WebView ou Capacitor.
-O arquivo incluído ainda não é um APK instalável.
+Esta é a cópia do arquivo Paintball_PVP.html encontrado na biblioteca. Não é possível garantir que seja o código original enviado anteriormente.
